@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Troco</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Troco</h1>
+
+            <p></p>
+
+            <label for="txt1">Digite o preço unitario do produto: R$</label><input type="number" id="caixaNumero1">
+
+            <label for="txt1">Digite a quantidade de unidades compradas:</label><input type="number" id="caixaNumero2">
+
+            <label for="txt1">Digite o valor pago pelo cliente:</label><input type="number" id="caixaNumero3">
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var caixaDeTexto1 = document.getElementById("caixaNumero1").value;
+
+            var precoDoProduto = parseFloat(caixaDeTexto1);
+
+            var caixaDeTexto2 = document.getElementById("caixaNumero2").value;
+
+            var quantidadeDeUnidades = parseFloat(caixaDeTexto2);
+
+            var caixaDeTexto3 = document.getElementById("caixaNumero3").value;
+
+            var valorPago = parseFloat(caixaDeTexto3);
+
+            var multiplicacao = precoDoProduto * quantidadeDeUnidades;
+
+            var subtracao = valorPago - multiplicacao;
+
+            var mensagem = "O valor do troco é R$ " + subtracao;
+
+            alert(mensagem);
+        }
+
+    </script>
+
+</body>
+</html>

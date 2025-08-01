@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Tabuada</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Tabuada</h1>
+
+            <p>Digite o número da tabuada que você deseja visualizar:</p>
+
+            <label for="txt1">Digite o número:</label><input type="text" id="txtNumero">
+
+            <button onclick="botao_click()">Calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var tabuadaTexto = document.getElementById("txtNumero").value;
+
+            var tabuada = parseInt(tabuadaTexto);
+
+            var mensagem = "A tabuada do " + tabuada + " é: \r";
+
+            for (var i = 1; i <= 10; i++) {
+
+                var calculo = i * tabuada;
+
+                var tabuadaAtual = i + " x " + tabuada + " = " + calculo + "\r";
+
+                mensagem += tabuadaAtual;
+
+            }
+
+            alert(mensagem);
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Números primos</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Números primos</h1>
+
+            <p>Digite o número de intervalos abaixo que você deseja saber quais são números primos:</p>
+
+            <label for="txt1">Digite o número:</label><input type="text" id="txtNumero">
+
+            <button onclick="botao_click()">Verificar</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var numeroTexto = document.getElementById("txtNumero").value;
+
+            var numero = parseFloat(numeroTexto);
+
+            mensagem = "Os números primos são: \r"
+
+            for (var i = 2; i <= numero; i++) {
+
+                var primo = true;
+
+                for (var j = 2; j < i; j++) {
+
+                    var resto = i % j;
+
+                    if (resto == 0) {
+
+                        primo = false;
+                    }
+                }
+
+                if (primo) {
+
+                    mensagem += i + "\r";
+                }
+            }
+
+            alert(mensagem);
+
+        }
+
+    </script>
+
+</body>
+</html>
